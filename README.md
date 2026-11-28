@@ -156,7 +156,7 @@ Infrastructure backbone for most agentic commerce protocols (ACP, AP2, UCP). Key
 
 ### AgentaOS
 
-**Merchant of record for AI agents**: an MCP server and API let an agent create products, checkout links and subscriptions and read customers and invoices, while AgentaOS is the legal seller that handles VAT, sales tax and invoices and pays the merchant out to a local bank account.
+**Merchant of record for AI agents**: an MCP server and API let an agent create products, checkout links and subscriptions and read customers and invoices, while AgentaOS is the legal seller that handles VAT where it applies and invoices, and pays the merchant out to their own bank in EUR or USD.
 
 - [AgentaOS MCP Server Setup](https://docs.agentaos.ai/mcp/setup) - Hosted MCP server for Claude, ChatGPT, Cursor and other MCP clients.
 - [Let an AI Agent Run Your Store](https://docs.agentaos.ai/guides/ai-agent) - Official guide to agent-driven checkouts and subscriptions.
