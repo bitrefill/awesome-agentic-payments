@@ -211,6 +211,13 @@ Bitrefill maintains this list and provides agentic commerce tooling: an eCommerc
 - [Bitrefill Agents](https://github.com/bitrefill/agents) - Agent skills for shopping on Bitrefill (bitrefill-website, bitrefill-cli).
 - [Bitrefill CLI](https://github.com/bitrefill/cli) - Command-line client. Browse, buy, and manage gift cards, top-ups, and eSIMs.
 
+### IMBA Wallet
+
+Ed25519-signed REST API and MIT-licensed MCP servers enabling AI agents to issue prepaid USDT-funded virtual Visa/Mastercard cards (Apple Pay/Google Pay), buy travel eSIMs (150+ countries), and purchase ~20,000 digital gift cards with pre-spend KYT checks.
+
+- [IMBA Wallet Agent API Docs](https://api-docs.imbawallet.com) - Official OpenAPI 3.0.3 documentation and Ed25519 auth reference.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - Official MIT-licensed hosted keyless docs MCP (`https://imbawallet.com/mcp/docs`) and Ed25519 spend MCP (`@imba_wallet/agent-mcp`).
+
 ## Further reading
 
 - [MCP, A2A, ACP, ANP Survey Paper](https://arxiv.org/html/2505.02279v1) - Academic comparison of all major agent protocols.
