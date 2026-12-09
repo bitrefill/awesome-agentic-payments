@@ -90,6 +90,7 @@ Uses HTTP 402 "Payment Required" for instant stablecoin payments over HTTP. Buil
 - [x402 Coinbase Documentation](https://docs.cdp.coinbase.com/x402/welcome) - Developer docs and quickstart.
 - [x402 on Solana](https://solana.com/developers/guides/getstarted/intro-to-x402) - Solana integration guide.
 - [x402 Foundation](https://github.com/x402-foundation/x402) - Neutral governance of the standard under the Linux Foundation, with 22 supporting organizations. [Foundation page](https://linuxfoundation.org/x402foundation/).
+- [OLEG x402 Tools](https://x402.fored.id/) - Live x402 v2.18 Base USDC security & developer audit API (90 pay-per-call endpoints, 173 remote MCP tools, A2A Agent Card, and Coinbase Bazaar discovery).
 
 ### L402
 
