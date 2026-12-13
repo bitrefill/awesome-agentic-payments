@@ -80,6 +80,8 @@ An open standard for machine payments, co-authored by Tempo and Stripe. MPP is d
 
 Commerce protocols define what to buy; payment rails define how to pay. These enable programmatic, machine-to-machine payments without human intervention.
 
+- [Heleket invoice contract — archived reference](https://github.com/turnazeynep081/heleket-invoice-archive) - Invoice/webhook fixtures, signature edge cases and payout reconciliation; the legacy instance still issues an invoice without an account.
+
 ### x402
 
 Uses HTTP 402 "Payment Required" for instant stablecoin payments over HTTP. Built by Coinbase, governed by the x402 Foundation (co-founded with Cloudflare). No API keys, accounts, or subscriptions needed. Serves as the crypto rail within Google's AP2 protocol.
