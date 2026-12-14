@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for your interest in contributing to Awesome Agentic Commerce.
+Thank you for your interest in contributing to Awesome Agentic Commerce and Payments.
 
 ## Guidelines
 
