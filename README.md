@@ -4,6 +4,8 @@
 
 Maintained by [Bitrefill](https://www.bitrefill.com). Contributions welcome. Last full review: December 2026.
 
+> **Building with agentic payments?** See what [Bitrefill's AI assistant can buy for you](https://www.bitrefill.com/assistant), or [talk to the Bitrefill team](https://bitrefill.typeform.com/to/BDmIVEsH?typeform-source=https%3A%2F%2Fgithub.com%2Fbitrefill%2Fawesome-agentic-payments).
+
 ## Contents
 
 - [What is agentic commerce?](#what-is-agentic-commerce)
