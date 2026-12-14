@@ -239,6 +239,7 @@ On-chain proposals that explicitly target AI agents: spending permissions, agent
 - [ERC-7710 and ERC-7715: Permissions and Session Keys](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-7710.md) - Draft. Spending policies and session keys that bound what an agent may spend. See also [ERC-7715](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-7715.md).
 - [ERC-8126: AI Agent Verification](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8126.md) - Draft. Risk scoring and verification for registered agents.
 - [ERC-8196: AI Agent Authenticated Wallet](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8196.md) - Draft. Policy-bound transactions and verifiable credential delegation for agents; builds on ERC-8004 and ERC-8126.
+- [ERC-8183: Agentic Commerce](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8183.md) - Draft. Job escrow for agent-to-agent commerce: a client funds a job, a provider submits the work, and an evaluator releases the funds or refunds the client. Discussion: [Ethereum Magicians](https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902).
 
 ### Solana
 
