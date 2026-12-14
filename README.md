@@ -196,7 +196,7 @@ How merchants, websites and payment networks tell trusted AI agents from bad bot
 
 Agents sign each request with an HTTP Message Signature (RFC 9421) and a tag for browsing or payment; merchants check the signature with Visa's public keys. Built with Cloudflare. Visa CLI also signs MPP payments with TAP.
 
-- [Trusted Agent Protocol](https://developer.visa.com/capabilities/trusted-agent-protocol) - Overview, [specifications](https://developer.visa.com/capabilities/trusted-agent-protocol/trusted-agent-protocol-specifications) and [docs](https://developer.visa.com/capabilities/trusted-agent-protocol/docs).
+- [Trusted Agent Protocol](https://developer.visa.com/capabilities/trusted-agent-protocol) - Overview, with [specifications and docs](https://developer.visa.com/docs/trusted-agent-protocol).
 - [TAP GitHub Repository](https://github.com/visa/trusted-agent-protocol) - Sample code.
 
 ### Web Bot Auth
