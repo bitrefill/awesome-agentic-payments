@@ -97,6 +97,7 @@ x402 lets a web service ask for payment with the HTTP 402 status code. The clien
 - [x402 on Solana](https://solana.com/developers/guides/getstarted/intro-to-x402) - Solana integration guide.
 - [x402 on Cardano](https://cardanofoundation.org/blog/how-to-add-cardano-x402-api) - Cardano Foundation guide and free mainnet facilitator.
 - [A2A x402 Extension](https://github.com/google-agentic-commerce/a2a-x402) - x402 payments between A2A agents, maintained by Google.
+- [Radar Agent Tools](https://radarbg.com/mcp) - Hosted Streamable-HTTP MCP server (anonymous `tools/list`) plus a catalog of ~1,165 x402 pay-per-call REST resources in USDC on 5 chains; public discovery at https://radarbg.com/.well-known/x402. Vendor-submitted, live 2026-12-17.
 
 ### MPP (Machine Payments Protocol)
 
