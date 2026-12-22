@@ -107,6 +107,7 @@ MPP lets a client pay for an API call or content over HTTP. The server answers 4
 - [MPP Specification Repository](https://github.com/tempoxyz/mpp-specs) - Source of the specifications.
 - [mppx](https://github.com/wevm/mppx) - TypeScript SDK. Also [mpp-go](https://github.com/tempoxyz/mpp-go), [mpp-rs](https://github.com/tempoxyz/mpp-rs), [pympp](https://github.com/tempoxyz/pympp) and [mpp-rb](https://github.com/stripe/mpp-rb).
 - [MPP Services Directory](https://mpp.dev/services) - Services that accept MPP payments.
+- [402.shop](https://402.shop) - Hosted digital products storefront and marketplace where people and AI agents buy and sell files and private content over MPP on Tempo.
 - [Stripe MPP Documentation](https://docs.stripe.com/payments/machine/mpp) - Accept MPP payments with Stripe.
 - [Solana Foundation MPP SDK](https://github.com/solana-foundation/mpp-sdk) - Multi-language SDK for MPP, x402 and AP2 on Solana.
 
