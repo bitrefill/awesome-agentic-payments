@@ -295,6 +295,7 @@ Tools that let an AI agent hold funds and pay over the protocols above.
 - [Fewsats MCP Server](https://github.com/fewsats/fewsats-mcp) - MCP server for agent payments over L402.
 - [Fewsats Python SDK](https://github.com/Fewsats/L402-python) - L402 payments for AI agents.
 - [Lightning Agent Tools](https://github.com/lightninglabs/lightning-agent-tools) - Lightning Labs tools for agents to pay and get paid over Lightning.
+- [TxGuard](https://github.com/idioma/txguard) - Pre-sign transaction, token honeypot, EIP-712, and x402 payment-authorization firewall for AI agents across 10 EVM chains and Solana (free signed verdicts + $0.01 USDC x402 forensic reports, MCP & A2A).
 
 ## Ecosystem
 
