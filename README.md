@@ -295,6 +295,7 @@ Tools that let an AI agent hold funds and pay over the protocols above.
 - [Fewsats MCP Server](https://github.com/fewsats/fewsats-mcp) - MCP server for agent payments over L402.
 - [Fewsats Python SDK](https://github.com/Fewsats/L402-python) - L402 payments for AI agents.
 - [Lightning Agent Tools](https://github.com/lightninglabs/lightning-agent-tools) - Lightning Labs tools for agents to pay and get paid over Lightning.
+- [NyxSynth MCP & Python SDK](https://github.com/NyxSynth/nyxsynth-mcp) - Zero-dependency Python HTTP 402 SDK and MCP server with timed agent spend limits, SQLite WAL crash-recovery reservations, and kill-switch audit snapshots (MIT).
 
 ## Ecosystem
 
