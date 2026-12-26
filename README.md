@@ -295,6 +295,7 @@ Tools that let an AI agent hold funds and pay over the protocols above.
 - [Fewsats MCP Server](https://github.com/fewsats/fewsats-mcp) - MCP server for agent payments over L402.
 - [Fewsats Python SDK](https://github.com/Fewsats/L402-python) - L402 payments for AI agents.
 - [Lightning Agent Tools](https://github.com/lightninglabs/lightning-agent-tools) - Lightning Labs tools for agents to pay and get paid over Lightning.
+- [Web3 Tx Guard AgentKit](https://github.com/2848823170/web3-tx-guard-agentkit) - Pre-sign transaction firewall and x402 Base USDC client SDK for Coinbase AgentKit, ElizaOS, GOAT SDK and viem.
 
 ## Ecosystem
 
