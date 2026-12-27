@@ -295,6 +295,7 @@ Tools that let an AI agent hold funds and pay over the protocols above.
 - [Fewsats MCP Server](https://github.com/fewsats/fewsats-mcp) - MCP server for agent payments over L402.
 - [Fewsats Python SDK](https://github.com/Fewsats/L402-python) - L402 payments for AI agents.
 - [Lightning Agent Tools](https://github.com/lightninglabs/lightning-agent-tools) - Lightning Labs tools for agents to pay and get paid over Lightning.
+- [Sato Agent](https://github.com/satohubai/sato-agent) - Turns a command or MCP agent into an onchain agent that pays for APIs over x402 inside owner-set limits.
 
 ## Ecosystem
 
