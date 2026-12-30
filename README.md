@@ -118,6 +118,7 @@ Lightning Labs' protocol for paid APIs over the Bitcoin Lightning Network. The s
 - [L402 GitHub Repository](https://github.com/lightninglabs/L402) - [Protocol specification](https://github.com/lightninglabs/L402/blob/master/protocol-specification.md), [agent spec](https://github.com/lightninglabs/L402/blob/master/agent-spec.md) and [macaroon spec](https://github.com/lightninglabs/L402/blob/master/macaroon-spec.md).
 - [Aperture](https://github.com/lightninglabs/aperture) - Production L402 reverse proxy for REST and gRPC APIs; also accepts MPP.
 - [Lightning Agent Tools](https://github.com/lightninglabs/lightning-agent-tools) - Tools for AI agents to pay and get paid over Lightning.
+- [Shinjuku Shield](https://github.com/ShinjukuStaition/shinjuku-shield) - Self-custody wallet and MCP server for private x402 payments in USDC on Solana.
 - [L402 for Agents](https://lightning.engineering/posts/2026-03-11-L402-for-agents/) - Lightning Labs post on L402 for AI agents.
 - [bLIP-0026](https://github.com/lightning/blips/pull/26) - Proposed Lightning specification for the HTTP 402 flow.
 
