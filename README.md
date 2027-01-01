@@ -194,6 +194,10 @@ Open standard, announced by Sierra and Meta, for personal AI agents that deal wi
 
 How merchants, websites and payment networks tell trusted AI agents from bad bots, and how agents prove who they act for.
 
+### Seller Trust & Credit Scoring
+
+- [StunList Agent Credit Bureau](https://credit.stunlist.com) - Independent 0-100 trust scores for 13,000+ x402 sellers and MCP tools, on-chain verified buyer outcomes, public Trust Feed (JSON/RSS), and zero-dependency `@stunlist/x402-trust` pre-payment middleware ([GitHub](https://github.com/stunlist1/agent-credit-bureau)).
+
 ### Visa Trusted Agent Protocol (TAP)
 
 Agents sign each request with an HTTP Message Signature (RFC 9421) and a tag for browsing or payment; merchants check the signature with Visa's public keys. Built with Cloudflare. Visa CLI also signs MPP payments with TAP.
